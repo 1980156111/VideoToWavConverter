@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.VideoToWavConverter" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#4F46E5</item>
+        <item name="colorPrimaryVariant">#4338CA</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="android:colorBackground">#F1F5F9</item>
+        <item name="colorOnSurface">#1E293B</item>
+        <item name="android:statusBarColor">#F1F5F9</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- 透明主题，用于分享接收 -->
+    <style name="Theme.AppCompat.Translucent" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

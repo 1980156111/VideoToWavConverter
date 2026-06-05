@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">音频提取器</string>
+    <string name="select_video">选择视频</string>
+    <string name="convert">提取音频</string>
+    <string name="converting">提取中...</string>
+    <string name="convert_success">提取成功</string>
+    <string name="convert_failed">提取失败</string>
+    <string name="no_video_selected">未选择视频</string>
+    <string name="select_video_hint">请选择要提取音频的视频文件</string>
+    <string name="save_location">保存位置</string>
+    <string name="view_file">查看文件</string>
+    <string name="folder_selected">已选择文件夹，共 %d 个视频</string>
+    <string name="selected_count">已选 %d</string>
+    <string name="converting_progress">正在转换 %1$d/%2$d: %3$s</string>
+    <string name="success_message">成功 %d 个</string>
+    <string name="fail_message">，失败 %d 个</string>
+    <string name="extraction_complete">全部转换成功</string>
+    <string name="extraction_partial">部分转换完成</string>
+</resources>

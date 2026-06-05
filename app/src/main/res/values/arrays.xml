@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="initial_slider_values">
+        <item>0</item>
+        <item>100</item>
+    </array>
+
+    <string-array name="audio_formats">
+        <item>MP3</item>
+        <item>WAV</item>
+        <item>AAC</item>
+        <item>FLAC</item>
+    </string-array>
+
+    <string-array name="sample_rates">
+        <item>44.1kHz</item>
+        <item>48kHz</item>
+        <item>16kHz</item>
+    </string-array>
+
+    <string-array name="bit_rates">
+        <item>128kbps</item>
+        <item>192kbps</item>
+        <item>256kbps</item>
+        <item>320kbps</item>
+    </string-array>
+</resources>
