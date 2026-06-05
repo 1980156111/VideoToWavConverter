@@ -2,6 +2,12 @@
 /shelf/
 /workspace.xml
 
+.claude
 .gradle
 .idea
 build
+app/build
+local.properties
+*.log
+*.iml
+
